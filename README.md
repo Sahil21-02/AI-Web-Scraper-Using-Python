@@ -22,4 +22,3 @@ Tech Stack: Python, Streamlit, Selenium.
  FOR EXAMPLE-can you please collect all the relevant information of indian & fetsive wear and organize it in a table
 
 It will provide you all the details in well organized form.
-sahil 
